@@ -1,0 +1,21 @@
+# 断势 · 雨夜
+角色逐帧动画由 LuizMelo 发布，CC0 1.0。
+- [Martial Hero](https://luizmelo.itch.io/martial-hero) · assets/hero
+- [Martial Hero 2](https://luizmelo.itch.io/martial-hero-2) · assets/foe
+- PNG 取自 [Chris Courses 教程中收录的两套素材](https://github.com/chriscourses/fighting-game/tree/e39c1c59ac5b133468da25ee2251f8062416ebdc/img)，受击文件改名 Hurt。未使用其游戏代码。
+
+[Kenney Particle Pack](https://kenney.nl/assets/particle-pack) · CC0 1.0。取自 [Godot 资源包](https://github.com/Calinou/kenney-particle-pack/tree/ab7086639ee73be31abd87feb21bf1402d4e8144)，见 assets/Kenney.txt。
+[CC0 条款](https://creativecommons.org/publicdomain/zero/1.0/)
+其余场景、战斗程序和音效来自本项目及《断势》原型。
+
+# 像素版
+- [Fusion Pixel Font](https://github.com/TakWolf/fusion-pixel-font/releases/tag/2026.11.10) 12px 简中等宽字体，随附原始 OFL 及上游许可，见 assets/font。
+- 战斗音效来自 OpenAI Sound 生成的五段独立声音素材，经裁切、分层和混音。金红预警和背景音乐保留原型设计。外部音效库仅作选材参考。
+- 画面由 stage.gd 在像素网格上绘制，角色与场景使用相同像素单位，中文界面使用双倍分辨率网格。
+交锋版继续使用上述 CC0 角色素材。举刀、扫刀、交刃、拨刀、反击和架刀回震使用本项目编写的程序动画。
+刃光版新增程序合成的金属鸣响 bell.wav 和双鼓 drums.wav，用于黄光与红光预警。
+试锋版围绕 Martial Hero 2 的 CC0 待机和两套攻击重排黄刀。heavy.gd 结合原画、补绘和逐帧时序生成动作。
+弧光版沿用 LuizMelo 的 CC0 面具和原角色设计。夜枭黄刀由弧光工坊 motion.py 生成三维姿势数据，再由 forge_arc.gd 在原生像素网格绘制身体、刀具与飘带。
+听风版沿用弧光的 CC0 面具和像素画法。普通刀、红刀和连击由听风工坊/motion.py 编排，经 forge_arc.gd 输出。
+破空版的拔刀剑气 rift.wav 由 make_rift.py 合成。黄刀弹反沿用普通交刃声，提高 2 dB。
+交刃版在 LuizMelo 的 CC0 角色基础上重绘孤行黄刀交锋的全身关键姿势。
