@@ -1,4 +1,4 @@
-# 断势 · 雨夜
+# 断势 · 破晓
 角色逐帧动画由 LuizMelo 发布，CC0 1.0。
 - [Martial Hero](https://luizmelo.itch.io/martial-hero) · assets/hero
 - [Martial Hero 2](https://luizmelo.itch.io/martial-hero-2) · assets/foe
@@ -19,3 +19,7 @@
 听风版沿用弧光的 CC0 面具和像素画法。普通刀、红刀和连击由听风工坊/motion.py 编排，经 forge_arc.gd 输出。
 破空版的拔刀剑气 rift.wav 由 make_rift.py 合成。黄刀弹反沿用普通交刃声，提高 2 dB。
 交刃版在 LuizMelo 的 CC0 角色基础上重绘孤行黄刀交锋的全身关键姿势。
+渡夜关卡沿用 LuizMelo 发布的 Martial Hero 2（CC0）攻击原帧和白色刀弧。pass_enemy.gd 在角色像素网格上改色并绘制斗笠、角冠和飘带。
+
+## 破晓
+六处新场景由 winter.gd 在像素网格上绘制。飞鸢、铁卫和霜侯沿用原素材改绘。绛影和无明以 Martial Hero 为基础换装。孤行白刀交锋姿势由 draw_gold_poses.py 绘制。游戏使用 Godot Engine，见 https://godotengine.org/license/ 。
