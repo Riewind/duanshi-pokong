@@ -7,15 +7,14 @@ main{margin:auto;width:min(1280px,96vw,calc((100dvh - 112px)*16/9))}header,foote
 @media(pointer:coarse),(max-width:760px){main,main:fullscreen{width:100%;display:block}section,main:fullscreen section{width:min(100%,calc((100dvh - 94px)*16/9));margin:auto}header,footer{display:none}#pad{display:flex;justify-content:center;gap:4px;flex-wrap:wrap;margin:4px auto;max-width:880px}#pad button{height:40px;min-width:10%;font-size:14px;padding:3px 6px}#pad div{flex-basis:100%;text-align:center}#pad div button{height:34px}#pad .hit{color:#ffe4a4;border-color:#986339}#pad button:active{background:#734327}}
 </style><link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
 <link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
-</head>
+<link rel="preload" as="fetch" href="index.wasm" crossorigin><link rel="preload" as="fetch" href="flow-43cd912221b8.pck" crossorigin></head>
 <body><main id="game"><header><strong>断势 · 回锋</strong><nav><button id="copy">复制反馈模板</button><button id="full">全屏</button></nav></header>
-<section><canvas id="canvas" tabindex="0"></canvas><div id="status"><strong>断 势　·　破 晓</strong><span id="info">初次加载约 40 MB，请稍候</span><progress id="bar"></progress></div></section>
+<section><canvas id="canvas" tabindex="0"></canvas><div id="status"><strong>断 势　·　回 锋</strong><span id="info">正在载入，请稍候</span><progress id="bar"></progress></div></section>
 <div id="pad"></div>
-<footer><span>白刀可挡可闪　 ·　 黄刀格挡　 ·　 红刀闪避　 ·　 青光跳跃</span><span>Enter 出发　 T 切难度　 Esc 说明 / 暂停　 Tab 返回选关</span></footer></main>
+<footer><span>白刀可挡可闪　 ·　 黄刀格挡　 ·　 红刀闪避　 ·　 青光跳跃</span><span>L 一线天　 Enter 出发　 T 切难度　 Esc 说明 / 暂停　 Tab 返回选关</span></footer></main>
 <script src="index.js"></script><script>
-const $=id=>document.getElementById(id), canvas=$('canvas'),config={"args":[],"canvasResizePolicy":1,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":7465628,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
-config.mainPack='flow-aaf512cdf1ee.pck';
-config.fileSizes[config.mainPack]=config.fileSizes['index.pck'];
+const $=id=>document.getElementById(id), canvas=$('canvas'),config={"args":[],"canvasResizePolicy":1,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":7604080,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+config.mainPack="flow-43cd912221b8.pck";config.fileSizes[config.mainPack]=config.fileSizes["index.pck"];
 const engine=new Engine(config);
 function fail(error){console.error(error);$('info').textContent='启动失败，请用支持 WebGL 2 的浏览器打开并刷新。';$('bar').hidden=true}
 if(Engine.getMissingFeatures({threads:false}).length)fail('WebGL 2 unavailable');

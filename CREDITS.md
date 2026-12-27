@@ -23,3 +23,13 @@
 
 ## 破晓
 六处新场景由 winter.gd 在像素网格上绘制。飞鸢、铁卫和霜侯沿用原素材改绘。绛影和无明以 Martial Hero 为基础换装。孤行白刀交锋姿势由 draw_gold_poses.py 绘制。游戏使用 Godot Engine，见 https://godotengine.org/license/ 。
+
+## 交锋录
+铁卫和霜侯的长枪、甲胄、头盔和动作由 draw_spearman.py 绘制。使用独立的 Pike 和 Marshal 图集。听锋版战斗鼓点由 make_beats.py 合成。
+
+## 回锋 · 试刃
+Pierce、Return、BreakGold 使用 Martial Hero 的 CC0 基础动作及项目补绘，武器、衣摆与刀光按同一像素网格离线绘制。敌人换色和光罩预先生成。
+
+## 烛龙 · 赤甲版
+焚月台将军、双手重刀与刀光为本项目原创像素图集。Dragon.png、DragonEdge.png 由回锋工坊/烛龙/forge.gd 离线生成。参考 Pedro Medeiros 的蓄势设计文章 https://www.patreon.com/saint11/posts/quick-tip-6877216 ，未引入外部角色图像。
+烛龙三叠斩新增 23 格原创动作。招式节奏参考图文攻略中的左右连斩与过顶终结，未移植外部游戏素材。https://www.gamepressure.com/nioh-2/magara-naotaka/z1d16f 与 https://gamewith.net/sekiro/article/show/8630
