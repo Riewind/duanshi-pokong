@@ -1,6 +1,6 @@
 <!doctype html><html lang="zh-CN"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>断势 · 破晓 | 九关试刀</title>
+<title>断势 · 回锋 | 九关试刀</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#070d1b;color:#ffe3a4;font:15px system-ui,sans-serif}
 main{margin:auto;width:min(1280px,96vw,calc((100dvh - 112px)*16/9))}header,footer,nav{display:flex;align-items:center;gap:12px}header,footer{justify-content:space-between;height:55px}strong{letter-spacing:.2em}button{background:#132236;color:#bad7e9;border:1px solid #34465b;padding:6px 12px;font:inherit;cursor:pointer;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}button:hover,button:active{color:#ffe3a4;border-color:#e29f54}section{position:relative;width:100%;aspect-ratio:16/9;outline:1px solid #474052;background:#0b1426}canvas{display:block;width:100%!important;height:100%!important;outline:0;image-rendering:pixelated;touch-action:none}#status{position:absolute;inset:0;background:#0e192d;display:grid;place-content:center;text-align:center;line-height:2}#status[hidden]{display:none}progress{accent-color:#ffc16f;width:52vw;max-width:460px}footer{color:#9dbece;font-size:14px}#pad{display:none}main:fullscreen{background:#060b14;width:100vw;display:grid;place-content:center}main:fullscreen section{width:min(100vw,177.7778dvh)}main:fullscreen header,main:fullscreen footer{display:none}
@@ -8,18 +8,20 @@ main{margin:auto;width:min(1280px,96vw,calc((100dvh - 112px)*16/9))}header,foote
 </style><link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
 <link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
 </head>
-<body><main id="game"><header><strong>断势 · 破晓</strong><nav><button id="copy">复制反馈模板</button><button id="full">全屏</button></nav></header>
-<section><canvas id="canvas" tabindex="0"></canvas><div id="status"><strong>断 势　·　破 晓</strong><span id="info">初次加载约 35 MB，请稍候</span><progress id="bar"></progress></div></section>
+<body><main id="game"><header><strong>断势 · 回锋</strong><nav><button id="copy">复制反馈模板</button><button id="full">全屏</button></nav></header>
+<section><canvas id="canvas" tabindex="0"></canvas><div id="status"><strong>断 势　·　破 晓</strong><span id="info">初次加载约 40 MB，请稍候</span><progress id="bar"></progress></div></section>
 <div id="pad"></div>
-<footer><span>白刀可挡可闪　 ·　 黄刀格挡　 ·　 红刀闪避</span><span>Enter 出发　 T 切难度　 Esc 说明 / 暂停　 Tab 返回选关</span></footer></main>
+<footer><span>白刀可挡可闪　 ·　 黄刀格挡　 ·　 红刀闪避　 ·　 青光跳跃</span><span>Enter 出发　 T 切难度　 Esc 说明 / 暂停　 Tab 返回选关</span></footer></main>
 <script src="index.js"></script><script>
-const $=id=>document.getElementById(id), canvas=$('canvas'),config={"args":[],"canvasResizePolicy":1,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":7467788,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const $=id=>document.getElementById(id), canvas=$('canvas'),config={"args":[],"canvasResizePolicy":1,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":7465628,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+config.mainPack='flow-aaf512cdf1ee.pck';
+config.fileSizes[config.mainPack]=config.fileSizes['index.pck'];
 const engine=new Engine(config);
 function fail(error){console.error(error);$('info').textContent='启动失败，请用支持 WebGL 2 的浏览器打开并刷新。';$('bar').hidden=true}
 if(Engine.getMissingFeatures({threads:false}).length)fail('WebGL 2 unavailable');
 else engine.startGame({canvas,onProgress:(n,total)=>{if(total){$('bar').value=n/total;$('info').textContent='载入九关　'+Math.floor(100*n/total)+'%'}}}).then(()=>{$('status').hidden=true;canvas.focus()},fail);
 $('full').onclick=async()=>{try{await $('game').requestFullscreen()}catch{alert('请使用浏览器的全屏功能')}canvas.focus()};
-$('copy').onclick=async()=>{const t='《断势 · 破晓》试玩反馈\n我打到了第__关，难度是__。\n最爽的一次交锋是__。\n最难看清或最不公平的一招是__。\n我想再来一局 / 退出，因为__。\n设备和浏览器（遇到卡顿时填写）__。';try{await navigator.clipboard.writeText(t);$('copy').textContent='已复制，粘贴到聊天填写';setTimeout(()=>$('copy').textContent='复制反馈模板',2600)}catch{prompt('复制后粘贴到聊天填写',t)}canvas.focus()};
+$('copy').onclick=async()=>{const t='《断势 · 回锋》试玩反馈\n我打到了第__关，难度是__。\n最爽的一次交锋是__。\n最难看清或最不公平的一招是__。\n我想再来一局 / 退出，因为__。\n设备和浏览器（遇到卡顿时填写）__。';try{await navigator.clipboard.writeText(t);$('copy').textContent='已复制，粘贴到聊天填写';setTimeout(()=>$('copy').textContent='复制反馈模板',2600)}catch{prompt('复制后粘贴到聊天填写',t)}canvas.focus()};
 const row=document.createElement('div');
 for(const [code,label] of Object.entries({KeyA:'◀',KeyD:'▶',KeyW:'跳',Space:'闪避',KeyK:'格挡',KeyJ:'斩',KeyL:'绝技',Enter:'确认',Escape:'暂停',Tab:'选关',KeyR:'重试',KeyT:'难度',KeyM:'声音',KeyB:'连战'})){
  const b=document.createElement('button');b.textContent=label;b.tabIndex=-1;
