@@ -33,3 +33,9 @@ Pierce、Return、BreakGold 使用 Martial Hero 的 CC0 基础动作及项目补
 ## 烛龙 · 赤甲版
 焚月台将军、双手重刀与刀光为本项目原创像素图集。Dragon.png、DragonEdge.png 由回锋工坊/烛龙/forge.gd 离线生成。参考 Pedro Medeiros 的蓄势设计文章 https://www.patreon.com/saint11/posts/quick-tip-6877216 ，未引入外部角色图像。
 烛龙三叠斩新增 23 格原创动作。招式节奏参考图文攻略中的左右连斩与过顶终结，未移植外部游戏素材。https://www.gamepressure.com/nioh-2/magara-naotaka/z1d16f 与 https://gamewith.net/sekiro/article/show/8630
+
+## 太刀交锋（听危试玩版）
+
+主角、服装、武器、怪物 71 和部分火花来自用户提供的 dnf2d参考素材。素材仅随本游戏提供试玩，未授予单独提取、再分发许可。太刀按包内造型选配。旧版提示钢音（本版未播放）assets/steel.wav 使用 Kenney Impact Sounds 的 impactMetal_light_003.ogg（CC0 1.0），采用 [jinglescript 整理版 metal-clang.wav](https://github.com/receptron/jinglescript/blob/main/samples/sfx/SOURCES.md)，叠加本项目挥砍与剑气音效。
+
+听危试作：烛龙黄光、红光预警由回锋工坊/鬼剑士/危音.py 合成。
