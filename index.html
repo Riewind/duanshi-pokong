@@ -1,6 +1,6 @@
 <!doctype html><html lang="zh-CN"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>断势 · 听危 | 九关试刀</title>
+<title>断势 · 回锋 | 九关试刀</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#070d1b;color:#ffe3a4;font:15px system-ui,sans-serif}
 main{margin:auto;width:min(1280px,96vw,calc((100dvh - 112px)*16/9))}header,footer,nav{display:flex;align-items:center;gap:12px}header,footer{justify-content:space-between;height:55px}strong{letter-spacing:.2em}button{background:#132236;color:#bad7e9;border:1px solid #34465b;padding:6px 12px;font:inherit;cursor:pointer;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}button:hover,button:active{color:#ffe3a4;border-color:#e29f54}section{position:relative;width:100%;aspect-ratio:16/9;outline:1px solid #474052;background:#0b1426}canvas{display:block;width:100%!important;height:100%!important;outline:0;image-rendering:pixelated;touch-action:none}#status{position:absolute;inset:0;background:#0e192d;display:grid;place-content:center;text-align:center;line-height:2}#status[hidden]{display:none}progress{accent-color:#ffc16f;width:52vw;max-width:460px}footer{color:#9dbece;font-size:14px}#pad{display:none}main:fullscreen{background:#060b14;width:100vw;display:grid;place-content:center}main:fullscreen section{width:min(100vw,177.7778dvh)}main:fullscreen header,main:fullscreen footer{display:none}
@@ -8,14 +8,15 @@ main{margin:auto;width:min(1280px,96vw,calc((100dvh - 112px)*16/9))}header,foote
 </style><link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
 <link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
 <link rel="preload" as="fetch" href="index.wasm" crossorigin></head>
-<body><main id="game"><header><strong>断势 · 听危</strong><nav><button id="copy">复制反馈模板</button><button id="full">全屏</button></nav></header>
-<section><canvas id="canvas" tabindex="0"></canvas><div id="status"><strong>断 势　·　听 危</strong><span id="info">正在载入，请稍候</span><progress id="bar"></progress></div></section>
+<body><main id="game"><header><strong>断势 · 回锋</strong><nav><button id="copy">复制反馈模板</button><button id="full">全屏</button></nav></header>
+<section><canvas id="canvas" tabindex="0"></canvas><div id="status"><strong>断 势　·　回 锋</strong><span id="info">正在载入，请稍候</span><progress id="bar"></progress></div></section>
 <div id="pad"></div>
-<footer><span>白刀可挡可闪　 ·　 黄刀格挡　 ·　 红刀闪避　 ·　 青光跳跃</span><span>L 一线天　 Enter 出发　 Esc 暂停与设置</span></footer></main>
+<footer><span>白刀可挡可闪　 ·　 黄刀格挡　 ·　 红刀闪避　 ·　 低扫可挡闪跳</span><span>L 一线天　 Enter 出发　 Esc 菜单</span></footer></main>
 <script src="index.js"></script><script>
-const $=id=>document.getElementById(id), canvas=$('canvas'),config={"args":[],"canvasResizePolicy":1,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":8516428,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const $=id=>document.getElementById(id), canvas=$('canvas'),config={"args":[],"canvasResizePolicy":1,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":10793264,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const engine=new Engine(config);
-const parts=["flow-fd6df715fef2-00.bin", "flow-fd6df715fef2-01.bin", "flow-fd6df715fef2-02.bin", "flow-fd6df715fef2-03.bin", "flow-fd6df715fef2-04.bin", "flow-fd6df715fef2-05.bin", "flow-fd6df715fef2-06.bin", "flow-fd6df715fef2-07.bin", "flow-fd6df715fef2-08.bin", "flow-fd6df715fef2-09.bin", "flow-fd6df715fef2-10.bin", "flow-fd6df715fef2-11.bin", "flow-fd6df715fef2-12.bin", "flow-fd6df715fef2-13.bin", "flow-fd6df715fef2-14.bin", "flow-fd6df715fef2-15.bin", "flow-fd6df715fef2-16.bin", "flow-fd6df715fef2-17.bin"];
+function fail(error){console.error(error);$('info').textContent='启动失败，请用支持 WebGL 2 的浏览器打开并刷新。';$('bar').hidden=true}
+const parts=["flow-56fa8abe5d56-00.bin", "flow-56fa8abe5d56-01.bin", "flow-56fa8abe5d56-02.bin", "flow-56fa8abe5d56-03.bin", "flow-56fa8abe5d56-04.bin", "flow-56fa8abe5d56-05.bin", "flow-56fa8abe5d56-06.bin", "flow-56fa8abe5d56-07.bin", "flow-56fa8abe5d56-08.bin", "flow-56fa8abe5d56-09.bin", "flow-56fa8abe5d56-10.bin", "flow-56fa8abe5d56-11.bin", "flow-56fa8abe5d56-12.bin", "flow-56fa8abe5d56-13.bin", "flow-56fa8abe5d56-14.bin", "flow-56fa8abe5d56-15.bin", "flow-56fa8abe5d56-16.bin", "flow-56fa8abe5d56-17.bin", "flow-56fa8abe5d56-18.bin", "flow-56fa8abe5d56-19.bin", "flow-56fa8abe5d56-20.bin", "flow-56fa8abe5d56-21.bin", "flow-56fa8abe5d56-22.bin"];
 async function start(){
  const chunks=await Promise.all(parts.map(async path=>{
   const response=await fetch(path);
@@ -28,16 +29,14 @@ async function start(){
    if(total){$('bar').value=n/total;$('info').textContent='载入九关　'+Math.floor(100*n/total)+'%'}
   }});
  } finally {URL.revokeObjectURL(pack)}
- $('status').hidden=true;
- canvas.focus();
+ $('status').hidden=true;canvas.focus();
 }
-function fail(error){console.error(error);$('info').textContent='启动失败，请用支持 WebGL 2 的浏览器打开并刷新。';$('bar').hidden=true}
 if(Engine.getMissingFeatures({threads:false}).length)fail('WebGL 2 unavailable');
 else start().catch(fail);
 $('full').onclick=async()=>{try{await $('game').requestFullscreen()}catch{alert('请使用浏览器的全屏功能')}canvas.focus()};
-$('copy').onclick=async()=>{const t='《断势 · 听危》试玩反馈\n我打到了第__关，难度是__。\n最爽的一次交锋是__。\n最难看清或最不公平的一招是__。\n我想再来一局 / 退出，因为__。\n设备和浏览器（遇到卡顿时填写）__。';try{await navigator.clipboard.writeText(t);$('copy').textContent='已复制，粘贴到聊天填写';setTimeout(()=>$('copy').textContent='复制反馈模板',2600)}catch{prompt('复制后粘贴到聊天填写',t)}canvas.focus()};
+$('copy').onclick=async()=>{const t='《断势 · 回锋》试玩反馈\n我打到了第__关，难度是__。\n最爽的一次交锋是__。\n最难看清或最不公平的一招是__。\n我想再来一局 / 退出，因为__。\n设备和浏览器（遇到卡顿时填写）__。';try{await navigator.clipboard.writeText(t);$('copy').textContent='已复制，粘贴到聊天填写';setTimeout(()=>$('copy').textContent='复制反馈模板',2600)}catch{prompt('复制后粘贴到聊天填写',t)}canvas.focus()};
 const row=document.createElement('div');
-for(const [code,label] of Object.entries({KeyA:'◀',KeyD:'▶',KeyW:'跳',Space:'闪避',KeyK:'格挡',KeyJ:'斩',KeyL:'绝技',Enter:'确认',Escape:'设置'})){
+for(const [code,label] of Object.entries({KeyA:'◀',KeyD:'▶',KeyW:'跳',Space:'闪避',KeyK:'格挡',KeyJ:'斩',KeyL:'绝技',Enter:'确认',Escape:'菜单'})){
  const b=document.createElement('button');b.textContent=label;b.tabIndex=-1;
  if(['KeyJ','KeyK','Space'].includes(code))b.className='hit';
  const key=code.startsWith('Key')?code.slice(3).toLowerCase():code==='Space'?' ':code;
