@@ -13,10 +13,10 @@ main{margin:auto;width:min(1280px,96vw,calc((100dvh - 112px)*16/9))}header,foote
 <div id="pad"></div>
 <footer><span>白刀可挡可闪　 ·　 黄刀格挡　 ·　 红刀闪避　 ·　 低扫可挡闪跳</span><span>L 一线天　 Enter 出发　 Esc 菜单</span></footer></main>
 <script src="index.js"></script><script>
-const $=id=>document.getElementById(id), canvas=$('canvas'),config={"args":[],"canvasResizePolicy":1,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":10950352,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const $=id=>document.getElementById(id), canvas=$('canvas'),config={"args":[],"canvasResizePolicy":1,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":10990692,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const engine=new Engine(config);
 function fail(error){console.error(error);$('info').textContent='启动失败，请用支持 WebGL 2 的浏览器打开并刷新。';$('bar').hidden=true}
-const parts=["flow-9923708f7fe1-00.bin", "flow-9923708f7fe1-01.bin", "flow-9923708f7fe1-02.bin", "flow-9923708f7fe1-03.bin", "flow-9923708f7fe1-04.bin", "flow-9923708f7fe1-05.bin", "flow-9923708f7fe1-06.bin", "flow-9923708f7fe1-07.bin", "flow-9923708f7fe1-08.bin", "flow-9923708f7fe1-09.bin", "flow-9923708f7fe1-10.bin", "flow-9923708f7fe1-11.bin", "flow-9923708f7fe1-12.bin", "flow-9923708f7fe1-13.bin", "flow-9923708f7fe1-14.bin", "flow-9923708f7fe1-15.bin", "flow-9923708f7fe1-16.bin", "flow-9923708f7fe1-17.bin", "flow-9923708f7fe1-18.bin", "flow-9923708f7fe1-19.bin", "flow-9923708f7fe1-20.bin", "flow-9923708f7fe1-21.bin", "flow-9923708f7fe1-22.bin"];
+const parts=["flow-bd98c9f09eed-00.bin", "flow-bd98c9f09eed-01.bin", "flow-bd98c9f09eed-02.bin", "flow-bd98c9f09eed-03.bin", "flow-bd98c9f09eed-04.bin", "flow-bd98c9f09eed-05.bin", "flow-bd98c9f09eed-06.bin", "flow-bd98c9f09eed-07.bin", "flow-bd98c9f09eed-08.bin", "flow-bd98c9f09eed-09.bin", "flow-bd98c9f09eed-10.bin", "flow-bd98c9f09eed-11.bin", "flow-bd98c9f09eed-12.bin", "flow-bd98c9f09eed-13.bin", "flow-bd98c9f09eed-14.bin", "flow-bd98c9f09eed-15.bin", "flow-bd98c9f09eed-16.bin", "flow-bd98c9f09eed-17.bin", "flow-bd98c9f09eed-18.bin", "flow-bd98c9f09eed-19.bin", "flow-bd98c9f09eed-20.bin", "flow-bd98c9f09eed-21.bin", "flow-bd98c9f09eed-22.bin"];
 async function start(){
  const chunks=await Promise.all(parts.map(async path=>{
   const response=await fetch(path);
